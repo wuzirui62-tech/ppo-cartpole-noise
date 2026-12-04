@@ -1,0 +1,2 @@
+# Lightweight environment for replotting saved data (tested with Python 3.12.16).
+matplotlib==3.10.8

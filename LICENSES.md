@@ -1,0 +1,2 @@
+# Attribution
+The vendored `src/cleanrl/ppo.py` and the upstream PPO documentation excerpt are from CleanRL, copyright (c) 2019 CleanRL developers, under the MIT licence in `licenses/CleanRL-MIT.txt`. The source commit recorded in the experiment archive is `fe8d8a03c41a7ef5b523e2e354bd01c363e786bb`. Archived project training wrappers, evaluation code, and outputs are separately identified in the README.
