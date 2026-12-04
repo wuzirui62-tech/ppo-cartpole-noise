@@ -1,0 +1,29 @@
+{
+  "train_noise_std_rad": [
+    0,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "training_seeds": [
+    1,
+    2,
+    3
+  ],
+  "action_selection": "greedy actor argmax",
+  "observation_noise_index": 2,
+  "evaluation_angle_rng_seed_sequence": "SeedSequence([evaluation_seed, 2027])",
+  "test_noise_std_rad": [
+    0,
+    0.01,
+    0.02,
+    0.04,
+    0.08
+  ],
+  "evaluation_seed_start_inclusive": 10000,
+  "evaluation_seed_end_inclusive": 10029,
+  "modes": [
+    "iid"
+  ],
+  "expected_rows": 1800
+}

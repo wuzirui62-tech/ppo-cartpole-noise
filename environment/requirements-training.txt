@@ -1,0 +1,8 @@
+# Original training and initial evaluation core dependencies; Python 3.13.18.
+--extra-index-url https://download.pytorch.org/whl/cpu
+gymnasium==1.4.0
+numpy==2.4.6
+torch==2.14.1+cpu
+tensorboard==2.21.0
+tyro==1.0.17
+matplotlib==3.10.0

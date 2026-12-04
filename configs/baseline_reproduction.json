@@ -1,0 +1,30 @@
+{
+  "cleanrl_commit": "fe8d8a03c41a7ef5b523e2e354bd01c363e786bb",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "packages": {
+    "gymnasium": "1.4.0",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6",
+    "tensorboard": "2.21.0",
+    "tyro": "1.0.17",
+    "matplotlib": "3.10.0"
+  },
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "training_observation_noise_sd_rad": 0.0,
+  "ppo_arguments_excluding_seed": [
+    "--env-id",
+    "CartPole-v1",
+    "--total-timesteps",
+    "500224",
+    "--num-envs",
+    "4",
+    "--num-steps",
+    "128",
+    "--no-cuda"
+  ],
+  "moving_average_episodes": 20
+}

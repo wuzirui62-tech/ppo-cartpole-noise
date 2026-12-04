@@ -1,0 +1,6 @@
+Saved-data verification (Python 3.12.16; Matplotlib 3.10.8):
+- Complete initial evaluation grid: 1,800 episode records; all returns 500.
+- Complete extended evaluation grid: 8,640 episode records, including 0 rad under both labels.
+- Recomputed means, sample SDs, normalised AUCs and paired differences agree with the archived extended summary CSVs to numerical tolerance.
+- Rebuilt report plots 3–5 and the results tables from the included CSVs.
+- Python syntax and command-line help for the relaunch entry point were checked. Training and simulation were not rerun.

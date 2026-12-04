@@ -1,0 +1,3 @@
+Input SHA256: a71c69317b01c3015f8564d5137f60a799dfd26b08d0758a3805720a445c30ff
+Gymnasium 1.4.0; NumPy 2.3.5; PyTorch 2.15.0+cpu
+60 common evaluation seeds (20000-20059). Persistent bias is drawn once per episode; independent noise is drawn each step. Both have marginal SD sigma across the corresponding draws. Error bars: sample SD across 3 training seeds. Normalised AUC: trapezoidal integral divided by 0.45 rad, in return units. This is a follow-up to the original exploratory evaluation.

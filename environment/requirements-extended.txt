@@ -1,0 +1,9 @@
+# Original evaluation provenance records gymnasium, numpy and torch.
+# pandas and matplotlib below are reproduction pins; their original exact
+# versions were not independently recorded in the extended experiment log.
+--extra-index-url https://download.pytorch.org/whl/cpu
+gymnasium==1.4.0
+numpy==2.3.5
+torch==2.15.0+cpu
+pandas==2.2.3
+matplotlib==3.10.0
