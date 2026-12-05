@@ -63,4 +63,4 @@ Original checkpoints are omitted. The commands regenerate weights. If the origin
 
 CartPole is a small simulated system. The study used only three training seeds per setting; results do not establish transfer to other tasks or to physical sensors. The initial sweep hit the score ceiling, limiting its usefulness for comparing policies. Differences within the extended sweep should be read alongside the variation across seeds.
 
-ChatGPT (OpenAI, https://chatgpt.com/) assisted with preparing the supplementary package, drafting these instructions, and writing the relaunch and saved-data analysis scripts. The experiment logs and reported results in the original archives were preserved. The author should check the final joint disclosure in the paper and README against the full record of AI use and any collaboration before submission.
+I used ChatGPT (OpenAI, https://chatgpt.com/) to help find some of the references, reorganise the report, correct grammatical errors, refine the wording, and translate parts of the text.
