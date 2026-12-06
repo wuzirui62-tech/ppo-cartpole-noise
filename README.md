@@ -22,7 +22,9 @@ python -m pip install -r requirements.txt
 python scripts/rebuild_results.py --out rebuilt
 ```
 
-The script verifies the initial and extended episode grids, then recomputes the extended return means, sample SDs and paired AUC results. It checks these against the archived summary CSVs and writes figures 3–5 as PNG and PDF, an initial clean-control table, and the extended result tables. Regenerated plots can differ in styling; `figures/` contains the original artwork used for the report, with vector copies where available. Figures 1–2 are included as the original static schematic artwork; no original drawing scripts were available. The original supplementary clean-control table uses the main-grid policies trained at 0 rad and evaluated at 0 rad; it is not drawn from the three separate baseline training curves.
+The script checks the archived evaluation records, regenerates Figures 3–5 and recomputes the numerical results. Table 1 is based on `rebuilt/extended_paired_auc_summary.csv`, which gives the three seed-paired AUC differences, their mean and their sample standard deviation. The paper rounds the values to one decimal place. The supplement also includes a ready-to-view PDF of the table and its LaTeX source in `figures/`.
+
+The two schematics are supplied as static images. In the paper, Figure 1 shows observation error patterns (`figures/figure_2_noise_patterns.png`), and Figure 2 shows the workflow (`figures/figure_1_experiment_overview.png`). These filenames are retained from the original archive. Rebuilt Figures 3–5 may differ from the archived versions in styling. The additional clean-control CSV describes policies from the main training grid evaluated at 0 rad; it does not use the three separate baseline reproduction runs.
 
 The initial evaluation contains 1,800 episode records and all returns were 500. The extended evaluation contains 8,640 episode records. At 0.02 rad training noise, the paired AUC differences were +56.78 (sample SD 52.52) for constant bias and -12.52 (sample SD 16.36) for independent noise. Each comparison uses three paired training seeds. AUC is the trapezoidal integral of mean return across test noise levels divided by 0.45 rad. The 0-rad case appears under both noise labels and those records should not be interpreted as independent tests.
 
@@ -63,4 +65,4 @@ Original checkpoints are omitted. The commands regenerate weights. If the origin
 
 CartPole is a small simulated system. The study used only three training seeds per setting; results do not establish transfer to other tasks or to physical sensors. The initial sweep hit the score ceiling, limiting its usefulness for comparing policies. Differences within the extended sweep should be read alongside the variation across seeds.
 
-I used ChatGPT (OpenAI, https://chatgpt.com/) to help find some of the references, reorganise the report, correct grammatical errors, refine the wording, and translate parts of the text.
+I used ChatGPT (OpenAI, https://chatgpt.com/) to help find some of the references, reorganise the report, correct grammatical errors, refine the wording, and translate parts of the text. I also used it to format Table 1 from the archived results and to help assemble the supplementary archive.
