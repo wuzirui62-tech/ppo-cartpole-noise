@@ -1,0 +1,30 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{booktabs}
+\begin{document}
+\begin{minipage}{8.4cm}
+\footnotesize
+\textbf{Table 1.} Paired differences in normalised AUC relative to the noiseless control.
+\medskip
+
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{Train SD (rad)} & \textbf{Seed 1} & \textbf{Seed 2} & \textbf{Seed 3} & \textbf{Mean $\pm$ SD} \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Independent noise}} \\
+0.01 & $-58.0$ & $-4.0$ & $+42.2$ & $-6.6 \pm 50.1$ \\
+0.02 & $-28.3$ & $+4.4$ & $-13.7$ & $-12.5 \pm 16.4$ \\
+0.04 & $-33.4$ & $-12.7$ & $+12.2$ & $-11.3 \pm 22.8$ \\
+\addlinespace[3pt]
+\multicolumn{5}{@{}l}{\textit{Persistent bias}} \\
+0.01 & $+159.9$ & $-8.7$ & $-139.5$ & $+3.9 \pm 150.1$ \\
+0.02 & $+114.3$ & $+11.3$ & $+44.8$ & $+56.8 \pm 52.5$ \\
+0.04 & $+120.1$ & $+43.3$ & $-48.2$ & $+38.4 \pm 84.3$ \\
+\bottomrule
+\end{tabular*}
+\medskip
+
+\textit{Note:} Positive differences favour the noise-trained policy over the noiseless control trained with the same seed. SD is the sample standard deviation across the three seed pairs.
+\end{minipage}
+\end{document}
